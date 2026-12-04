@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto y horario - Barbería MZ</title>
+  <meta name="description" content="Contacto de Barbería MZ: C/ de la Planeta, 10, 43710 Santa Oliva. Teléfono y WhatsApp 611 158 589. Lunes a viernes de 16:30 a 20:30 y sábados de 11:00 a 13:30.">
+  <meta name="author" content="Zareck Martínez">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera contenedor">
+    <a class="logo" href="index.html">
+      <img src="img/marca/logo-mz-monograma.png" alt="" width="50" height="49">
+      Barbería MZ
+    </a>
+    <nav aria-label="Menú principal">
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        <li><a class="boton" href="#contacto">Reservar cita</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="contenedor pagina-contacto">
+
+    <header class="titulo-pagina">
+      <h1>Contacto</h1>
+      <p>Para pedir cita o preguntar cualquier cosa, llama o escribe por WhatsApp. También puedes usar el formulario.</p>
+    </header>
+
+    <section id="contacto">
+      <h2>Datos de contacto</h2>
+      <dl class="datos-contacto">
+        <dt>Dirección</dt>
+        <dd>
+          <address>C/ de la Planeta, 10, 43710 Santa Oliva</address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=C%2F%20de%20la%20Planeta%2C%2010%2C%2043710%20Santa%20Oliva" target="_blank" rel="noopener">Ver en Google Maps (se abre en otra pestaña)</a>
+        </dd>
+        <dt>Teléfono</dt>
+        <dd><a href="tel:+34611158589">611 158 589</a></dd>
+        <dt>WhatsApp</dt>
+        <dd><a href="https://wa.me/34611158589" target="_blank" rel="noopener">Escribir por WhatsApp (se abre en otra pestaña)</a></dd>
+      </dl>
+
+      <table class="horario">
+        <caption>Horario</caption>
+        <tbody>
+          <tr data-dia="1"><th scope="row">Lunes</th><td>16:30 - 20:30</td></tr>
+          <tr data-dia="2"><th scope="row">Martes</th><td>16:30 - 20:30</td></tr>
+          <tr data-dia="3"><th scope="row">Miércoles</th><td>16:30 - 20:30</td></tr>
+          <tr data-dia="4"><th scope="row">Jueves</th><td>16:30 - 20:30</td></tr>
+          <tr data-dia="5"><th scope="row">Viernes</th><td>16:30 - 20:30</td></tr>
+          <tr data-dia="6"><th scope="row">Sábado</th><td>11:00 - 13:30</td></tr>
+          <tr data-dia="0" class="cerrado"><th scope="row">Domingo</th><td>Cerrado</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <form class="formulario" method="post" aria-labelledby="titulo-formulario">
+        <h2 id="titulo-formulario">Formulario de contacto</h2>
+        <p class="texto-gris"><strong>Aviso:</strong> el navegador comprueba que los campos estén bien rellenados antes de enviar, pero esta web no tiene servidor, así que el mensaje no llega a ningún sitio. Para que se enviara haría falta configurar un servidor o un servicio de formularios. Si quieres que el mensaje llegue, usa el teléfono o WhatsApp.</p>
+
+        <p class="campo">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="ayuda-nombre">
+          <small class="ayuda" id="ayuda-nombre">Mínimo 2 letras.</small>
+        </p>
+
+        <p class="campo">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" autocomplete="email" required maxlength="100" aria-describedby="ayuda-email">
+          <small class="ayuda" id="ayuda-email">Por ejemplo: nombre@dominio.com</small>
+        </p>
+
+        <p class="campo">
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto" required>
+            <option value="">Elige un asunto</option>
+            <option value="servicio">Pregunta sobre un servicio</option>
+            <option value="cita">Cambiar o cancelar una cita</option>
+            <option value="otro">Otra cosa</option>
+          </select>
+        </p>
+
+        <p class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" required minlength="10" maxlength="1000" aria-describedby="ayuda-mensaje"></textarea>
+          <small class="ayuda" id="ayuda-mensaje">Mínimo 10 caracteres.</small>
+        </p>
+
+        <p class="campo casilla">
+          <input type="checkbox" id="consentimiento" name="consentimiento" required>
+          <label for="consentimiento">He leído y acepto la <a href="privacidad.html">política de privacidad</a>.</label>
+        </p>
+
+        <!-- Sin JavaScript: el navegador no deja enviar si falta un campo obligatorio (required)
+             o si el correo no tiene el formato correcto (type="email") -->
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="pie contenedor">
+    <section>
+      <h2>Barbería MZ</h2>
+      <address>
+        C/ de la Planeta, 10<br>
+        43710 Santa Oliva<br>
+        <a href="tel:+34611158589">611 158 589</a> ·
+        <a href="https://wa.me/34611158589" target="_blank" rel="noopener">WhatsApp</a>
+      </address>
+    </section>
+    <nav aria-label="Páginas de la web">
+      <h2>Páginas</h2>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Información legal">
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="privacidad.html">Política de privacidad</a></li>
+        <li><a href="aviso-legal.html">Aviso legal</a></li>
+      </ul>
+    </nav>
+    <p class="pie-final">© 2026 Barbería MZ · Proyecto Pj1 de Lenguajes de marcas · Zareck Martínez</p>
+  </footer>
+</body>
+</html>
