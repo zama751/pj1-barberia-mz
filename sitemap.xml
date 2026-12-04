@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mapa del sitio: la lista de páginas de la web para los buscadores -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://zama751.github.io/pj1-barberia-mz/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://zama751.github.io/pj1-barberia-mz/servicios.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://zama751.github.io/pj1-barberia-mz/sobre-nosotros.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://zama751.github.io/pj1-barberia-mz/contacto.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://zama751.github.io/pj1-barberia-mz/privacidad.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://zama751.github.io/pj1-barberia-mz/aviso-legal.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+</urlset>

@@ -1,0 +1,6 @@
+# Todos los buscadores pueden ver todas las páginas
+User-agent: *
+Allow: /
+
+# Dónde está el mapa del sitio
+Sitemap: https://zama751.github.io/pj1-barberia-mz/sitemap.xml

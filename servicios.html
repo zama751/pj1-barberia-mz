@@ -6,8 +6,85 @@
   <title>Servicios y precios - Barbería MZ</title>
   <meta name="description" content="Servicios y precios de Barbería MZ: corte (10 €, 30 min), corte y barba (12 €, 45 min) y colorimetría (35 €, 2 h). Con cita previa.">
   <meta name="author" content="Zareck Martínez">
+  <!-- SEO: dirección principal de la página (canonical) y datos para cuando se comparte el enlace (Open Graph) -->
+  <link rel="canonical" href="https://zama751.github.io/pj1-barberia-mz/servicios.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Barbería MZ">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Servicios y precios - Barbería MZ">
+  <meta property="og:description" content="Servicios y precios de Barbería MZ: corte (10 €, 30 min), corte y barba (12 €, 45 min) y colorimetría (35 €, 2 h). Con cita previa.">
+  <meta property="og:url" content="https://zama751.github.io/pj1-barberia-mz/servicios.html">
+  <meta property="og:image" content="https://zama751.github.io/pj1-barberia-mz/img/fotos/puesto-barberia.jpg">
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/estilos.css">
+
+  <!-- Datos estructurados (Schema.org): la lista de servicios con su precio -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Servicios de Barbería MZ",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Service",
+          "name": "Corte",
+          "description": "Degradados, texturizados o cortes clásicos.",
+          "provider": {
+            "@type": "BarberShop",
+            "name": "Barbería MZ",
+            "url": "https://zama751.github.io/pj1-barberia-mz/"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "10",
+            "priceCurrency": "EUR"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Service",
+          "name": "Corte y barba",
+          "description": "Corte de pelo y arreglo y perfilado de la barba.",
+          "provider": {
+            "@type": "BarberShop",
+            "name": "Barbería MZ",
+            "url": "https://zama751.github.io/pj1-barberia-mz/"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "12",
+            "priceCurrency": "EUR"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Service",
+          "name": "Colorimetría",
+          "description": "Mechas y color, por ejemplo rubios o platas.",
+          "provider": {
+            "@type": "BarberShop",
+            "name": "Barbería MZ",
+            "url": "https://zama751.github.io/pj1-barberia-mz/"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "35",
+            "priceCurrency": "EUR"
+          }
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
